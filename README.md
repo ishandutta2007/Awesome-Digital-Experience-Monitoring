@@ -111,6 +111,9 @@ The open-source ecosystem offers powerful modular building blocks for RUM, synth
 16. ⚙️ **[grafana/synthetic-monitoring-agent](https://github.com/grafana/synthetic-monitoring-agent)** [![GitHub_Stars](https://img.shields.github.io/github/stars/grafana/synthetic-monitoring-agent?style=social&color=white)](https://github.com/grafana/synthetic-monitoring-agent/stargazers)  
     Synthetic monitoring agent used by Grafana Cloud and self-hosted Grafana installations for continuous probe execution.
 
+17. ⚙️ **[NikKurkov/sitewatcher](https://github.com/NikKurkov/sitewatcher)** [![GitHub_Stars](https://img.shields.io/github/stars/NikKurkov/sitewatcher?style=social&color=white)](https://github.com/NikKurkov/sitewatcher/stargazers)\
+    Self-hosted synthetic checks for website availability, response time, and TLS certificate expiry, with public status pages.
+
 ---
 
 ## 🏛️ DEM Architectural Pillars
